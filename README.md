@@ -1,60 +1,63 @@
-# Pump.Fun Bundler - Pumpfun-Pumpswap-Migration-Bot
+# Pump.Fun Bundler – Pumpfun Pumpswap Migration Bot
 
-**Pump.Fun Bundler(Pumpfun Pumpswap Migration Bot)** – your ultimate solution for bundling on Pump.Fun with advanced profile creation and anti-bubble maps + migrate pumpswap + buy on pumpswap within one transaction!
+**Pump.Fun Bundler (Pumpfun Pumpswap Migration Bot)** is a comprehensive solution for bundling operations on Pump.Fun and Pumpswap. It enables advanced profile creation, anti-bubble measures, migration to Pumpswap, and token purchases—all within a single transaction.
 
-I have updated this to migrate to **Pumpswap** so can charge bundling on **Pumpswap** and buy token on pumpswap with bundle.
+---
 
-## Contact
-
-For more details or need help, contact here: [Telegram](https://t.me/shiny0103) | [Twitter](https://x.com/0xTan1319)
-
-## Sample tx
-
-- [Pumpfun-pumpswap migration tx](https://solscan.io/tx/2JDAAvyPnxVKKrn9HTXH6yJVwANMQivFFFZqsiMkSBYAop7qsUXgg29SFP4NzjmbRBmhzV4hiPGapZuUnmnEFqMa)
-
-- [pumpfun updated recently so i have update it with jito](https://explorer.jito.wtf/bundle/bee59fbe77afc3ce1448bd7c4857b31718ba148dc63020d230ec043568126996)
-  
 ## Features
 
 ### Seamless UI
-- **Intuitive User Interface:** Experience a straightforward and completely automatic user interface designed for ease of use and efficiency.
+- **Intuitive Interface:** Fully automated and user-friendly interface designed for speed and efficiency.
 
 ### Advanced Profile Creation
-- **Random Profiles:** Automatically generate profiles for each wallet to ensure maximum authenticity, with each wallet holding different random tokens.
+- **Randomized Profiles:** Automatically generates unique profiles for each wallet, ensuring maximum authenticity with distinct tokens per wallet.
 
 ### Custom LUT Program
-- **Custom LUT Program:** Leverage our custom Look-Up Table (LUT) program to optimize your launch strategies.
+- **Look-Up Table Optimization:** Utilizes a custom LUT program to optimize launch strategies for controlled and efficient operations.
 
 ### Automatic Supply Deviation
-- **Supply Management:** Automatically manage supply deviations for smooth and efficient launches.
+- **Supply Management:** Dynamically handles supply deviations to ensure smooth token launches.
 
-### Custom Configurable Buyers
-- **Configurable Buyers:** Customize and configure up to 20 different keypair buyers for personalized launch strategies.
+### Configurable Buyers
+- **Multi-Wallet Customization:** Configure up to 20 keypair buyers to suit personalized launch strategies.
 
-### Unmatched Performance
-- **Performance and Speed:** Benefit from unparalleled performance, stability, and speed with our tool.
+### High Performance
+- **Speed & Stability:** Engineered for unmatched performance, reliability, and efficiency across all bundling operations.
 
-### Custom Onchain Program
-- **Onchain Integration:** Seamlessly integrate and operate with our bespoke onchain program.
+### Onchain Program Integration
+- **Seamless Onchain Logic:** Operates with a custom onchain program for integrated bundling and transaction management.
 
 ### Complex Sell Strategies
-- **Sell Strategies:** Implement complex percentage-based sell strategies across all keypairs simultaneously.
+- **Automated Selling:** Execute complex percentage-based sell strategies across all keypairs simultaneously.
 
-### And Much More!
-- Discover even more features designed to optimize your launch experience and help you profit from your Pump.Fun launches.
+---
 
-## Overview
+## How It Works
 
-- Creating wallets to buy tokens from the pool you creating.
+1. **Wallet Creation:** Automatically generate wallets to interact with token pools.  
+2. **Look-Up Table (LUT):** Create and extend LUTs to simulate and bundle transactions.  
+3. **Bundled Transactions:** Combine pool creation, token metadata, and multi-wallet purchases into a single transaction.  
+4. **Sell Operations:** Execute bundled sell operations from multiple wallets simultaneously.  
+5. **Fund Aggregation:** Collect SOL from multiple wallets efficiently after buy/sell operations.
 
-- Creating Lookuptable
+---
 
-- Extending Lookuptable and simulations of each transactions to bundle
+## Sample Transactions
 
-- Bundle createPool with the token of metadata transaction and 3 transactions buying from 28 wallets.
+- [Pumpfun-Pumpswap Migration TX](https://solscan.io/tx/2JDAAvyPnxVKKrn9HTXH6yJVwANMQivFFFZqsiMkSBYAop7qsUXgg29SFP4NzjmbRBmhzV4hiPGapZuUnmnEFqMa)  
+- [Updated Pumpfun with Jito Integration](https://explorer.jito.wtf/bundle/bee59fbe77afc3ce1448bd7c4857b31718ba148dc63020d230ec043568126996)
 
-- Sell tokens at once from 24 wallets using bundle when you want
+---
 
-- Gathering Sol from 24 wallets you bundle buy and sell
+## Contact
 
+- **Telegram:** [https://t.me/Kei4650](https://t.me/Kei4650)  
+- **Twitter:** [https://x.com/kei_4650](https://x.com/kei_4650)  
 
+---
+
+## Notes
+
+- Supports multi-wallet operations with advanced LUT simulation.  
+- Fully automated profile creation and anti-bubble mechanisms.  
+- Optimized for high-performance Solana bundling operations.
